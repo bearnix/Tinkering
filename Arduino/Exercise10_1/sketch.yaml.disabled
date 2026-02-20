@@ -1,0 +1,13 @@
+profiles:
+  Test-kit:
+    fqbn: arduino:avr:uno
+    platforms:
+      - platform: arduino:avr (1.8.7)
+    programmer: ""
+    port: /dev/ttyACM0
+    port_config:
+      baudrate: "115200"
+      bits: "8"
+      parity: none
+      stop_bits: one
+default_profile: Test-kit
